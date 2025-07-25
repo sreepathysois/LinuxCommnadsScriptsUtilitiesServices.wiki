@@ -66,10 +66,11 @@ sudo chmod g+s /data-project
 Now every file created inside /data-project will automatically belong to datateam. 
 
 
+✅ Summary: What This Demo Shows 
+
 <html>
 <body>
-<!--StartFragment--><h2 data-start="2159" data-end="2193">✅ Summary: What This Demo Shows</h2>
-<div class="_tableContainer_80l1q_1"><div tabindex="-1" class="_tableWrapper_80l1q_14 group flex w-fit flex-col-reverse">
+<!--StartFragment--><html><head></head><body>
 Action | Demonstrates
 -- | --
 groupadd, useradd | Managing users and groups
@@ -78,6 +79,6 @@ chown, chmod | File and folder ownership and permissions
 su, passwd | User switching and password setting
 setgid bit | Shared group ownership for collaborative work
 
-</div></div><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
