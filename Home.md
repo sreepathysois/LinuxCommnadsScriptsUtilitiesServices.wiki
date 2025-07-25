@@ -1,1 +1,1 @@
-Welcome to the LinuxCommnadsScriptsUtilitiesServices wiki!
+Welcome to the Linux Commands Scripts Utilities Services wiki!
