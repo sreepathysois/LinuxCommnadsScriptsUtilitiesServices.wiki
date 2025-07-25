@@ -89,20 +89,3 @@ sudo systemctl disable weather-analyze
 sudo rm /etc/systemd/system/weather-analyze.service
 sudo rm -rf /srv/weather-app ~/weather-app 
 
-
-
-<html>
-<body>
-<!--StartFragment--><h2 data-start="2239" data-end="2249">✅ Recap</h2>
-<div class="_tableContainer_80l1q_1"><div tabindex="-1" class="_tableWrapper_80l1q_14 group flex w-fit flex-col-reverse">
-Step | Action
--- | --
-📥 Download CSV | With curl
-🐍 Analyze with Python | Using pandas
-⚙️ Schedule execution | As a systemd service
-🗃 Output stored | In summary.csv
-🔄 Auto-run on boot | With enable
-
-</div></div><!--EndFragment-->
-</body>
-</html>
