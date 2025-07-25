@@ -37,19 +37,26 @@ sudo passwd bob
 
 
 📁 3. Create Shared Folder for the Group
+
 ✅ Create Folder
 sudo mkdir /data-project
-✅ Change Group Ownership
 
+✅ Change Group Ownership
 sudo chown :datateam /data-project 
 
 ✅ Set Group Read/Write Access
-bash
-Copy
-Edit
+
 sudo chmod 770 /data-project
 7 = rwx (read/write/execute) for owner
-
 7 = rwx for group
+0 = no access for others 
 
-0 = no access for others
+📄 4. Create and Access Files
+✅ As User alice
+sudo su - alice
+cd /data-project
+echo "Alice's work" > alice_notes.txt
+✅ As User bob
+sudo su - bob
+cd /data-project
+cat alice_notes.txt  # ✅ Access is allowed
