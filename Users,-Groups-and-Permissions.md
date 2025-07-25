@@ -1,13 +1,25 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-File | Description
--- | --
-/etc/passwd | Stores user account information (name, UID, GID, shell, home dir)
-/etc/shadow | Stores encrypted passwords (only readable by root)
-/etc/group | Lists all groups and their members
-/etc/gshadow | Stores secure group info (group passwords, if used)
+# 🧑‍💻 Linux Users, Groups, and Permissions – Practical Walkthrough
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+This guide helps understand how Linux manages users, groups, and file permissions using a hands-on demo with shared folders.
+
+---
+
+## 👥 1. Where Are User and Group Details Stored?
+
+| File             | Description                                           |
+|------------------|-------------------------------------------------------|
+| `/etc/passwd`    | User account info (username, UID, GID, home, shell)  |
+| `/etc/shadow`    | Encrypted user passwords (only root-readable)        |
+| `/etc/group`     | Lists groups and their members                       |
+| `/etc/gshadow`   | Secure group info (e.g., group passwords)            |
+
+---
+
+## 🧑‍🤝‍🧑 2. Create Group and Users
+
+We'll create a shared group called `datateam` and two users in it.
+
+### ✅ Create Group
+
+```bash
+sudo groupadd datateam
