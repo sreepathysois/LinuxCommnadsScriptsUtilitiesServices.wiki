@@ -35,7 +35,7 @@ sudo useradd -m -G datateam bob
 sudo passwd alice
 sudo passwd bob
 
-
+---
 ## 📁 3. Create Shared Folder for the Group
 
 ✅ Create Folder
