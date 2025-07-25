@@ -41,4 +41,15 @@ sudo passwd bob
 sudo mkdir /data-project
 ✅ Change Group Ownership
 
-sudo chown :datateam /data-project
+sudo chown :datateam /data-project 
+
+✅ Set Group Read/Write Access
+bash
+Copy
+Edit
+sudo chmod 770 /data-project
+7 = rwx (read/write/execute) for owner
+
+7 = rwx for group
+
+0 = no access for others
