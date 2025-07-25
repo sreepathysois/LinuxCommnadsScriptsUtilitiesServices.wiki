@@ -29,4 +29,9 @@ Create Users and Add to Group
 sudo useradd -m -G datateam alice
 sudo useradd -m -G datateam bob
 -m: creates home directory
--G: adds user to the group
+-G: adds user to the group 
+
+✅ Set Passwords
+sudo passwd alice
+sudo passwd bob
+
