@@ -59,4 +59,25 @@ echo "Alice's work" > alice_notes.txt
 ✅ As User bob
 sudo su - bob
 cd /data-project
-cat alice_notes.txt  # ✅ Access is allowed
+cat alice_notes.txt  # ✅ Access is allowed📌 5. Enforce Group Ownership for Future Files
+Set the SetGID bit so all new files inside inherit the group:
+
+sudo chmod g+s /data-project
+Now every file created inside /data-project will automatically belong to datateam. 
+
+
+<html>
+<body>
+<!--StartFragment--><h2 data-start="2159" data-end="2193">✅ Summary: What This Demo Shows</h2>
+<div class="_tableContainer_80l1q_1"><div tabindex="-1" class="_tableWrapper_80l1q_14 group flex w-fit flex-col-reverse">
+Action | Demonstrates
+-- | --
+groupadd, useradd | Managing users and groups
+/etc/passwd, /etc/group | Location of user/group info
+chown, chmod | File and folder ownership and permissions
+su, passwd | User switching and password setting
+setgid bit | Shared group ownership for collaborative work
+
+</div></div><!--EndFragment-->
+</body>
+</html>
