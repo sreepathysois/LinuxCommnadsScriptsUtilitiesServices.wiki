@@ -66,7 +66,7 @@ sudo chmod g+s /data-project
 Now every file created inside /data-project will automatically belong to datateam. 
 
 
-✅ Summary: What This Demo Shows 
+✅ Summary: What This Demo Shows  
 
 <html>
 <body>
