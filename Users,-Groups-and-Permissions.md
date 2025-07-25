@@ -22,4 +22,11 @@ We'll create a shared group called `datateam` and two users in it.
 ### ✅ Create Group
 
 ```bash
-sudo groupadd datateam
+sudo groupadd datateam 
+
+Create Users and Add to Group
+
+sudo useradd -m -G datateam alice
+sudo useradd -m -G datateam bob
+-m: creates home directory
+-G: adds user to the group
