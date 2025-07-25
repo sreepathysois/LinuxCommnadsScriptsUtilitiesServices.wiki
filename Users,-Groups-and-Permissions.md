@@ -36,7 +36,7 @@ sudo passwd alice
 sudo passwd bob
 
 
-📁 3. Create Shared Folder for the Group
+## 📁 3. Create Shared Folder for the Group
 
 ✅ Create Folder
 sudo mkdir /data-project
@@ -51,7 +51,7 @@ sudo chmod 770 /data-project
 7 = rwx for group
 0 = no access for others 
 
-📄 4. Create and Access Files
+## 📄 4. Create and Access Files
 ✅ As User alice
 sudo su - alice
 cd /data-project
