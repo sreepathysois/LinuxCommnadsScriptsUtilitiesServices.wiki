@@ -4,8 +4,14 @@ This guide covers essential Linux commands and tools for monitoring system perfo
 
 ---
 
+# CPU, Memory, Disk I/O Utilization tools: 
+
 ## 1. top 
 
 List the process details on the system. 
 
-## 2. htop 
+## 2. htop  
+
+More extended version of it with enhances cpu amd memory utilization highlights.. 
+
+## 3. 
