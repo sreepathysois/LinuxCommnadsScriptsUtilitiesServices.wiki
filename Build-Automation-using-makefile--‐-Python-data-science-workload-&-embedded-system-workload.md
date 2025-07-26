@@ -15,8 +15,6 @@ It’s powered by a tool called make.
 ## 2. Create Sample CSV Dataset
 Create data/raw.csv:
 
-cat <<EOF > data/raw.csv
-
 Name,Marks
 
 Alice,85
