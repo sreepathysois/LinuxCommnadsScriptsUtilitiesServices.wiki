@@ -10,7 +10,9 @@ It’s powered by a tool called make.
 ## 1. Create Folder & Files
 
 * mkdir -p ds_project/{data,scripts,models,results}
-* cd ds_project 
+* cd ds_project  
+
+
 
 ## 2. Create Sample CSV Dataset
 Create data/raw.csv:
@@ -42,13 +44,10 @@ print("✅ Preprocessing complete.")
 
 
 import pandas as pd
-
 import pickle
 
 df = pd.read_csv('data/clean.csv')
-
 avg = df['Marks'].mean()
-
 
 with open('models/model.pkl', 'wb') as f:
     pickle.dump({'avg_marks': avg}, f)
