@@ -12,6 +12,16 @@ List the process details on the system.
 
 ## 2. htop  
 
-More extended version of it with enhances cpu amd memory utilization highlights.. 
+More extended version of it with enhances cpu amd memory utilization highlights..  
+
+Features:
+
+Scrollable and colored display
+
+Mouse and keyboard support
+
+Tree view of process hierarchy
+
+Easy sorting and filtering
 
 ## 3. 
