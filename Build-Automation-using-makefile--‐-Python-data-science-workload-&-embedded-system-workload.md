@@ -16,8 +16,8 @@ It’s powered by a tool called make.
 
 ## 2. Create Sample CSV Dataset
 
-##3. Create required scripts
+## 3. Create required scripts
 
-##4. Create Makefile
+## 4. Create Makefile
 
-##5. Evaluate Makefile
+## 5. Evaluate Makefile
