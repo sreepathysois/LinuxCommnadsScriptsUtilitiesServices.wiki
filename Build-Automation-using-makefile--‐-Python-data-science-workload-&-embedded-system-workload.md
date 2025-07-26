@@ -16,11 +16,17 @@ It’s powered by a tool called make.
 Create data/raw.csv:
 
 cat <<EOF > data/raw.csv
+
 Name,Marks
+
 Alice,85
+
 Bob,72
+
 Charlie,90
-EOF 
+
+EOF
+
 
 ## 3. Create Python Scripts
 🔹 scripts/preprocess.py
