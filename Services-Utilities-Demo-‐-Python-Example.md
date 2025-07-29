@@ -10,7 +10,7 @@ This walkthrough shows how to:
 
 ## 📦 1. Create a Working Directory
 
-```bash
+
 mkdir -p ~/weather-app
 cd ~/weather-app
 🌐 2. Download Dataset using curl
@@ -28,9 +28,6 @@ Create the Python file:
 nano analyze.py
 Paste the following:
 
-python
-Copy
-Edit
 import pandas as pd
 
 df = pd.read_csv("weather.csv")
