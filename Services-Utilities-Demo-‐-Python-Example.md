@@ -31,10 +31,17 @@ Paste the following:
 import pandas as pd
 
 df = pd.read_csv("weather.csv")
+
 summary = df.describe()
+
 summary.to_csv("summary.csv")
+
 print("Summary generated at summary.csv")
-Install pandas if not available:
+
+
+
+
+## Install pandas if not available:
 
 
 pip3 install pandas
@@ -46,11 +53,15 @@ cat summary.csv
 📁 4. Move Files to Shared Location
 
 sudo mkdir -p /srv/weather-app
+
 sudo cp analyze.py weather.csv /srv/weather-app/
+
 sudo chown -R root:root /srv/weather-app
-⚙️ 5. Create a systemd Service
+
+## 5. Create a systemd Service
 
 sudo tee /etc/systemd/system/weather-analyze.service > /dev/null <<EOF
+
 [Unit]
 Description=Weather Analyzer Script
 After=network.target
@@ -63,26 +74,39 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 EOF
-🚀 6. Start and Enable the Service
+
+## 6. Start and Enable the Service
 
 sudo systemctl daemon-reload
+
 sudo systemctl start weather-analyze
-Check logs:
+
+## 7. Check logs:
 
 
 journalctl -u weather-analyze --no-pager
+
+
 Verify output:
 
 
 cat /srv/weather-app/summary.csv
+
+
 Enable on boot:
 
 
 sudo systemctl enable weather-analyze
-🧼 Optional: Clean Up
+
+
+## 8. Optional: Clean Up
 
 sudo systemctl stop weather-analyze
+
 sudo systemctl disable weather-analyze
+
 sudo rm /etc/systemd/system/weather-analyze.service
+
 sudo rm -rf /srv/weather-app ~/weather-app 
+
 
