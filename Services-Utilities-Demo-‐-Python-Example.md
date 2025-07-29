@@ -72,11 +72,14 @@ After=network.target
 
 [Service]
 ExecStart=/usr/bin/python3 /srv/weather-app/analyze.py
+
 WorkingDirectory=/srv/weather-app
+
 Restart=on-failure
 
 [Install]
 WantedBy=multi-user.target
+
 EOF
 
 ## 6. Start and Enable the Service
