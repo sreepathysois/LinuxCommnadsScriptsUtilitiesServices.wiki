@@ -13,7 +13,8 @@ This walkthrough shows how to:
 
 mkdir -p ~/weather-app
 cd ~/weather-app
-🌐 2. Download Dataset using curl
+
+##  2. Download Dataset using curl
 We'll use a public CSV dataset (heights and weights):
 
 curl -o weather.csv https://people.sc.fsu.edu/~jburkardt/data/csv/hw_200.csv
@@ -21,7 +22,8 @@ Check contents:
 
 
 head weather.csv
-🐍 3. Write the Python Analysis Script
+
+##  3. Write the Python Analysis Script
 Create the Python file:
 
 
