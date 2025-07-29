@@ -67,10 +67,13 @@ sudo chown -R root:root /srv/weather-app
 sudo tee /etc/systemd/system/weather-analyze.service > /dev/null <<EOF
 
 [Unit]
+
 Description=Weather Analyzer Script
+
 After=network.target
 
 [Service]
+
 ExecStart=/usr/bin/python3 /srv/weather-app/analyze.py
 
 WorkingDirectory=/srv/weather-app
@@ -78,6 +81,7 @@ WorkingDirectory=/srv/weather-app
 Restart=on-failure
 
 [Install]
+
 WantedBy=multi-user.target
 
 EOF
