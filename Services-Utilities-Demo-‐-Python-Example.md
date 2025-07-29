@@ -49,8 +49,10 @@ Run and test:
 
 
 python3 analyze.py
+
 cat summary.csv
-📁 4. Move Files to Shared Location
+
+## 4. Move Files to Shared Location
 
 sudo mkdir -p /srv/weather-app
 
