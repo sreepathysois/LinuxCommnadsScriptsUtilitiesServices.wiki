@@ -66,7 +66,12 @@ cut -d',' -f2: Extracts the Dept column.
 
 tail -n +2: Skips the header row.
 
-sort | uniq -c: Groups and counts each department.
+sort | uniq -c: Groups and counts each department.  
+
+
+**Similarly using AWK:**
+
+awk -F',' 'NR>1 {dept[$2]++} END {for (d in dept)  print d, dept[d]}' students.csv
 
 🏅 5. awk – Highest Marks per Department
 
