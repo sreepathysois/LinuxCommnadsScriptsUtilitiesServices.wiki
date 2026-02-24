@@ -60,9 +60,9 @@ nmap -sn 192.168.1.0/24
 
 ## 🔍 2️⃣ ss – Modern Socket Inspection Tool
 
-** ss replaces netstat and is faster.**
+**ss replaces netstat and is faster.**
 
-** Show Listening TCP Ports**
+**Show Listening TCP Ports**
 ```bash
 ss -ltn
 ```
